@@ -41,7 +41,7 @@ python login3.py
 
 ## Author
 
-**Rukhsana Anjum**
+**Rukhsana Bano**
 
 ## License
 
